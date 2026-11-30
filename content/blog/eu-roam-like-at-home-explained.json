@@ -1,0 +1,89 @@
+{
+  "updated": "2026-11-30",
+  "type": "post",
+  "slug": "blog/eu-roam-like-at-home-explained",
+  "date": "2026-11-30",
+  "eyebrow": "Roaming",
+  "title": "EU Roam Like at Home: Fair Use Limits Explained",
+  "description": "How EU roam like at home works: which countries are covered, fair use data limits, spending alerts, the 4-month rule and why the UK is not included.",
+  "h1": "EU roam like at home: what’s covered, the fair use limits and the traps",
+  "intro": "Roam like at home means that if your phone plan is from an EU country, you can use it in other EU countries at your normal domestic price. It sounds simple, but fair use limits, long-stay rules and non-covered networks catch people out. Here is what the European Commission says, in plain English.",
+  "cardText": "Which countries are covered, how fair use limits are worked out and what still costs extra.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1757435755336-f715ff8896d8",
+    "alt": "Eiffel Tower seen from a Paris street café",
+    "credit": "Lens by Benji",
+    "creditUrl": "https://unsplash.com/@lens_by_benji"
+  },
+  "keywords": [
+    "roam like at home",
+    "eu roaming rules",
+    "eu roaming fair use policy",
+    "roaming in europe",
+    "roam like at home countries",
+    "does roam like at home include uk",
+    "eu roaming data limit",
+    "mobile roaming eu 2026",
+    "roaming charges europe",
+    "roaming surcharge 4 months"
+  ],
+  "sections": [
+    {
+      "h2": "What is roam like at home?",
+      "html": "<p>Roam like at home (RLAH) is an EU rule that stops mobile operators charging extra for calls, texts and data when you travel in other covered countries. According to the European Commission, it applies <strong>automatically</strong>, so you do not need to switch anything on. You should also get the same quality of service as at home, including 5G if your home plan includes it, though operators must tell you where that is not technically possible.</p><p>For our wider overview of roaming for UK, US and EU travellers, see our <a href=\"/roaming/\">roaming guide</a>.</p>"
+    },
+    {
+      "h2": "Which countries are covered?",
+      "html": "<p>As of November 2026 the Commission lists the 27 EU countries plus <strong>Iceland, Liechtenstein, Norway, Ukraine and Moldova</strong>. Ukraine and Moldova joined on 1 January 2026. The Commission also says it opened negotiations in November 2026 to extend the rules to Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia, but that is not in force yet.</p><p>See our <a href=\"/europe/\">Europe hub</a> for how operators and networks differ from country to country.</p>"
+    },
+    {
+      "h2": "Does roam like at home cover the UK?",
+      "html": "<p>No. The Commission states that RLAH does not apply in the UK since it left the EU, although <strong>some operators keep the benefits voluntarily</strong>. If you are travelling between the UK and the EU, your allowance depends on your own plan, so read the roaming section of your contract or your provider’s website before you go. Our <a href=\"/networks/\">networks guide</a> shows which companies run which brands, which helps when a brand is not clear about its policy.</p>"
+    },
+    {
+      "h2": "Fair use limits on data",
+      "html": "<p>If you have an unlimited plan, or pay very little per gigabyte, your operator may set a <strong>fair use data limit</strong> for roaming. The Commission explains the formula: roaming limit in GB = 2 × (monthly bundle price excluding VAT ÷ the regulated wholesale cap per GB).</p><ul><li>You must be told about the limit in advance and alerted when you reach <strong>80%</strong> of it.</li><li>Beyond the limit, data can cost up to €2 per GB plus VAT, falling to €1 per GB in 2027.</li><li>Operators must send spending alerts at €50 and €100 for unlimited or very low-cost data plans, and you can opt out of the cut-off.</li></ul><p>Unsure what your plan counts as? Our <a href=\"/sim-only-deals/\">SIM-only guide</a> explains what to look for in allowances, and the roaming section of your contract will give your exact limit.</p>"
+    },
+    {
+      "h2": "The 4-month rule for long stays",
+      "html": "<p>RLAH is designed for temporary travel. The Commission says that if you use roaming in another EU country for a longer period than you spend at home, over about four months, your operator may contact you and apply a surcharge. If you are moving abroad, take a local plan rather than relying on roaming; our guide to <a href=\"/blog/switch-mobile-provider-keep-number/\">switching mobile provider and keeping your number</a> covers the process in the UK.</p>"
+    },
+    {
+      "h2": "A pre-trip checklist",
+      "html": "<ol><li>Find the roaming section of your contract or your provider’s website and note any data limit.</li><li>Check whether your destination is on the Commission’s covered list, and whether your plan covers the UK or non-EU countries such as Switzerland.</li><li>Turn on any spending alerts or cut-offs you want, and keep the 80% fair use alert switched on.</li><li>Turn off roaming on planes and ferries unless you are happy to pay for it.</li><li>If you will be away for months, consider a local plan or a travel eSIM instead; see <a href=\"/blog/esim-explained/\">eSIM explained</a>.</li></ol>"
+    },
+    {
+      "h2": "What is not covered: planes, ships and premium numbers",
+      "html": "<ul><li><strong>Planes and boats:</strong> onboard networks (non-terrestrial networks) are not covered by RLAH and are usually expensive. You should get an alert, and the service stops automatically at €50 of extra charges or another limit you set.</li><li><strong>Premium and value-added numbers:</strong> operators must tell you which numbers may cost extra from abroad. Check your contract and the text you receive when crossing a border.</li></ul><p>If you are charged something you think is wrong, complain to your operator first. If that fails, the Commission says you can contact your national telecoms regulator.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is roaming free in the EU?",
+      "a": "For people with an EU mobile plan, roaming in other covered countries is charged at domestic prices, subject to fair use limits, according to the European Commission. Your plan’s terms set the exact limit."
+    },
+    {
+      "q": "Is the UK part of roam like at home?",
+      "a": "No. The Commission says RLAH does not apply to the UK, although some operators voluntarily keep the benefits. Check your own provider’s roaming terms."
+    },
+    {
+      "q": "How is the roaming fair use data limit calculated?",
+      "a": "For unlimited or very cheap data plans, the Commission gives the formula: 2 × (monthly price excluding VAT ÷ the regulated wholesale cap per GB). Your operator must warn you in advance and alert you at 80%."
+    },
+    {
+      "q": "Can I use roam like at home if I live abroad?",
+      "a": "Not for the long term. If your roaming use over about four months is greater than your use at home, your operator may contact you and apply a surcharge."
+    }
+  ],
+  "sources": [
+    {
+      "title": "European Commission: Roaming (Roam Like At Home)",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/roaming"
+    }
+  ],
+  "related": [
+    "roaming",
+    "europe",
+    "mobile"
+  ]
+}
