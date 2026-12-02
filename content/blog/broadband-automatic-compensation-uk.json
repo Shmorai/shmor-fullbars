@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-02",
+  "type": "post",
+  "slug": "blog/broadband-automatic-compensation-uk",
+  "date": "2026-12-02",
+  "eyebrow": "Your rights",
+  "title": "Broadband Automatic Compensation: What You're Owed",
+  "description": "UK broadband/landline automatic compensation: what BT and EE pay for late activation, loss of service and missed engineer visits, and what to do if unpaid.",
+  "h1": "Broadband automatic compensation: what you're owed when things go wrong",
+  "intro": "If your broadband goes down, your new line is not ready on time or an engineer does not turn up, some UK providers must pay you compensation automatically, without you claiming. The scheme is set by Ofcom's rules and the rates are reviewed each April. Here is what the providers' own pages say you get, when you do not qualify, and what to do if the money does not arrive. Figures are as of December 2026.",
+  "cardText": "What UK providers pay automatically for late activation, broken broadband and missed engineer appointments.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1516044734145-07ca8eef8731",
+    "alt": "Home broadband router with its status lights on",
+    "credit": "Misha Feshchak",
+    "creditUrl": "https://unsplash.com/@extaf_ms"
+  },
+  "keywords": [
+    "broadband automatic compensation",
+    "automatic compensation broadband",
+    "ofcom automatic compensation",
+    "broadband compensation uk",
+    "broadband outage compensation",
+    "missed engineer appointment compensation",
+    "landline compensation",
+    "broadband delayed start compensation",
+    "how to claim broadband compensation",
+    "bt automatic compensation",
+    "ee automatic compensation"
+  ],
+  "sections": [
+    {
+      "h2": "What is automatic compensation for broadband?",
+      "html": "<p>It is a scheme, brought in under Ofcom's rules, in which participating broadband and landline providers pay customers when service falls short in set ways. The key word is <strong>automatic</strong>: the provider credits your account and you do not have to ask. Rates are reviewed every year in line with CPI inflation and apply to incidents that begin from 1 April, according to the BT and EE pages. Incidents that began before 1 April are paid at the previous year's rate.</p><p>Because each provider publishes its own schedule, <strong>check your provider's page</strong> for its current figures. The numbers below come from BT and EE, which listed identical rates when this post was written.</p>"
+    },
+    {
+      "h2": "What you can get paid for, and how much",
+      "html": "<p>Both BT and EE list three situations:</p><ul><li><strong>Late activation:</strong> £6.46 for each full day after the date the provider confirmed in writing, until your service is live.</li><li><strong>Repair delay:</strong> £10.34 for each extra day if a <strong>total loss of service</strong> is not fixed within two working days of you reporting it. Working days are Monday to Friday, excluding public holidays.</li><li><strong>Missed appointment:</strong> £32.31 if an engineer misses the appointment or the provider changes it with less than 24 hours' notice.</li></ul><p>Payment is credited to your account within 30 days. Both providers cap compensation at 60 days for a total loss, fault or delayed activation.</p>"
+    },
+    {
+      "h2": "When you won't get compensation",
+      "html": "<p>There are exclusions, so read your provider's list. EE's page says, for example, that you are not covered if:</p><ul><li>the fault is <strong>intermittent</strong> or inside your home</li><li>the fault was fixed within two working days</li><li>you were not home for the engineer or did not accept the earliest available date when rebooking</li><li>you were told about the appointment change more than 24 hours ahead</li><li>the missed appointment was for an activation or full-outage visit (those are handled under the other two payments)</li></ul><p>BT's page also says its scheme covers <strong>residential</strong> customers only; business contracts have a separate process.</p>"
+    },
+    {
+      "h2": "What to do if you're owed compensation but don't get it",
+      "html": "<p>Keep a note of the date you reported the fault, the reference number and any appointment confirmations. If the credit does not appear within 30 days, contact the provider and quote those details. If it still will not pay, you can make a formal complaint, and if it is not resolved you can take it to the free ombudsman scheme your provider belongs to (Ofcom explains how). Our guide to <a href=\"/blog/slow-broadband-right-to-leave/\">leaving a contract when broadband is too slow</a> covers a related right, and the <a href=\"/switching/\">switching guide</a> explains moving to a new provider.</p>"
+    },
+    {
+      "h2": "Leaving after a long outage",
+      "html": "<p>BT and EE both say that if a loss of service is not resolved within 30 days you can leave without termination charges. If you are weighing a move, compare your options in our <a href=\"/broadband/\">broadband guide</a> and see how <a href=\"/blog/one-touch-switch/\">One Touch Switch</a> keeps the process simple. Don't cancel your old service until the new one is confirmed working, or you risk a gap with no connection.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I have to claim automatic compensation?",
+      "a": "No. BT and EE say it is credited to your account within 30 days without a claim. If it does not arrive, contact your provider with your fault reference."
+    },
+    {
+      "q": "How much is broadband compensation per day?",
+      "a": "BT and EE list £10.34 per extra day for a total loss of service not fixed within two working days, and £6.46 per day for late activation. Check your own provider's current schedule."
+    },
+    {
+      "q": "Does a slow connection count?",
+      "a": "The schemes described by BT and EE cover total loss of service, late activation and missed appointments. Slow speeds are handled under Ofcom's broadband speed codes and your contract rights instead."
+    },
+    {
+      "q": "Does the scheme cover mobile phones?",
+      "a": "No. The automatic compensation described here applies to broadband and landline services, not mobile."
+    }
+  ],
+  "sources": [
+    {
+      "title": "BT: Automatic compensation for broadband and landline issues",
+      "url": "https://www.bt.com/help/account-and-billing/automatic-compensation"
+    },
+    {
+      "title": "EE: Automatic compensation for broadband or landline issues",
+      "url": "https://www.ee.co.uk/autocomp"
+    },
+    {
+      "title": "Ofcom: Automatic compensation",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/automatic-compensation"
+    }
+  ],
+  "related": [
+    "switching",
+    "blog/slow-broadband-right-to-leave"
+  ]
+}
