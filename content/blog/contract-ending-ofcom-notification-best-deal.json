@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-04",
+  "type": "post",
+  "slug": "blog/contract-ending-ofcom-notification-best-deal",
+  "date": "2026-12-04",
+  "eyebrow": "Know your rights",
+  "title": "Contract Ending? Ofcom's Best-Deal Alert Explained",
+  "description": "Out of contract broadband or mobile? Ofcom rules make UK providers text or email you 10 to 40 days before your contract ends. See what the alert must say.",
+  "h1": "Phone or broadband contract ending? What your provider must tell you",
+  "intro": "Since February 2020, UK broadband, mobile, home phone and pay TV providers have had to warn you before your minimum contract ends, and keep reminding you if you stay on afterwards. That message is easy to ignore as junk, yet it is the cheapest prompt you will ever get to haggle or switch. Here is what the rules say, what the message must include and how to use it to pay less.",
+  "cardText": "Ofcom rules: the 10 to 40 day end-of-contract alert, the yearly best-deal reminder and how to use them.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/1920px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
+    "alt": "A hand holding a black smartphone",
+    "credit": "Dennis Cortés / CC0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Black_smartphone_in_hand_(Unsplash).jpg"
+  },
+  "keywords": [
+    "end of contract notification ofcom",
+    "broadband contract ending",
+    "mobile contract ending what to do",
+    "out of contract broadband price",
+    "out of contract mobile phone uk",
+    "ofcom best tariff notification",
+    "annual best tariff notification",
+    "end of contract text message broadband",
+    "leave broadband contract without penalty",
+    "what happens when my phone contract ends"
+  ],
+  "sections": [
+    {
+      "h2": "What is an end-of-contract notification?",
+      "html": "<p>According to Ofcom, the UK communications regulator, rules in force since <strong>15 February 2020</strong> require broadband, mobile, home phone and pay TV providers to tell customers when their minimum contract period is coming to an end. Residential customers should get a standalone message, by <strong>text, email or letter</strong>, between <strong>10 and 40 days</strong> before the contract ends.</p><p>The message is meant to stop people drifting onto higher out-of-contract prices without realising (as of December 2026, check Ofcom’s pages for any later changes).</p>"
+    },
+    {
+      "h2": "What the alert must tell you",
+      "html": "<p>Ofcom’s rules say the notification covers:</p><ul><li>the <strong>date your minimum contract ends</strong></li><li>what you currently get and what you pay</li><li>any change to your service or price once the contract period ends</li><li>the <strong>notice period</strong> you need to give if you want to leave</li><li>the provider’s <strong>best deals</strong>, including prices available only to new customers</li></ul><p>For bundled mobile customers, Ofcom says the notice must include at least one SIM-only deal. Seeing the new-customer price is the useful part: it shows what you could ask your current provider to match.</p>"
+    },
+    {
+      "h2": "Still out of contract? The annual best-deal reminder",
+      "html": "<p>The rules do not stop once your contract ends. Customers who stay out of contract must get an <strong>annual best tariff notification</strong> at least once every 12 months, reminding them they are out of contract and setting out the provider’s best deals. The provider chooses when to send it, so keep an eye on texts and emails rather than waiting for a date.</p><p>If you have not had either message and think you should have, ask your provider and, if the answer is unsatisfactory, use its complaints process.</p>"
+    },
+    {
+      "h2": "How to use the alert to pay less",
+      "html": "<ol><li><strong>Check the price after the end date.</strong> Compare it with the best deal quoted in the message.</li><li><strong>Read the notice period.</strong> Do not assume you can leave at any moment; confirm what you must do and by when.</li><li><strong>Ask your current provider to match the new-customer price.</strong> Loyalty discounts are not guaranteed, so ask politely and have a rival offer ready.</li><li><strong>Compare rivals.</strong> For mobile, <a href=\"/sim-only-deals/\">SIM-only deals</a> often separate the airtime from the handset; for broadband, see our <a href=\"/broadband/\">broadband guide</a>. Check which network a brand uses on our <a href=\"/networks/\">networks page</a>.</li><li><strong>Switch properly.</strong> Broadband moves are simpler with <a href=\"/blog/one-touch-switch/\">One Touch Switch</a>, and mobile users can <a href=\"/blog/switch-mobile-provider-keep-number/\">keep their number with a PAC or STAC</a>.</li></ol>"
+    },
+    {
+      "h2": "Pitfalls to avoid",
+      "html": "<ul><li><strong>Handset payments:</strong> if your phone is on a separate credit agreement, ending the airtime contract does not necessarily end what you owe on the handset. Check your paperwork.</li><li><strong>Auto-renewals:</strong> some providers move you to a new term if you take no action. Read what you are agreeing to.</li><li><strong>Price rises during a contract:</strong> separate rules apply, so see our guide to <a href=\"/blog/mid-contract-price-rises/\">mid-contract price rises</a>.</li></ul>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When must my provider tell me my contract is ending?",
+      "a": "Ofcom’s rules require a notification by text, email or letter between 10 and 40 days before your minimum contract period ends."
+    },
+    {
+      "q": "Does the rule cover mobile phones and broadband?",
+      "a": "Yes. Ofcom says it applies to broadband, mobile, home phone and pay TV providers, for residential customers."
+    },
+    {
+      "q": "What if I am already out of contract?",
+      "a": "You should receive an annual best tariff notification at least once every 12 months, reminding you that you are out of contract and showing the provider’s best deals."
+    },
+    {
+      "q": "Can I negotiate with my current provider?",
+      "a": "Yes. Use the new-customer deals quoted in the alert and rival offers as leverage, but a discount is never guaranteed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ofcom: Companies must tell customers about their best deals",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/companies-must-tell-customers-about-their-best-deals"
+    },
+    {
+      "title": "Ofcom: Helping consumers get better deals (statement)",
+      "url": "https://www.ofcom.org.uk/__data/assets/pdf_file/0018/148140/statement-helping-consumers-get-better-deals.pdf"
+    }
+  ],
+  "related": [
+    "switching",
+    "blog/mid-contract-price-rises",
+    "blog/switch-mobile-provider-keep-number"
+  ]
+}
