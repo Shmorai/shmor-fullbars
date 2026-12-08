@@ -1,0 +1,85 @@
+{
+  "updated": "2026-12-07",
+  "type": "post",
+  "slug": "blog/locked-phone-unlock-switch-network-uk",
+  "date": "2026-12-07",
+  "eyebrow": "Mobile guides",
+  "title": "Locked Phone? How to Unlock It and Switch (UK)",
+  "description": "Is your phone locked to one network? Learn what Ofcom's 2021 ban on locked handsets means, how to check, and how to unlock an older phone before you switch.",
+  "h1": "Locked phone? What Ofcom’s rules say and how to unlock it before switching network",
+  "intro": "A phone that only accepts one network’s SIM can put you off switching, even when a better SIM-only deal is on offer. Since December 2021, UK mobile companies have not been allowed to sell locked handsets, but older phones can still be locked. Here is how to check, what to ask your provider, and what to do if you are stuck.",
+  "cardText": "What Ofcom’s locked-handset ban covers, how to check an older phone, and how to unlock before you switch.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Nano_SIM_card_and_tray.jpg/1920px-Nano_SIM_card_and_tray.jpg",
+    "alt": "A nano SIM card next to a SIM tray",
+    "credit": "BwDraco / CC BY-SA 3.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Nano_SIM_card_and_tray.jpg"
+  },
+  "keywords": [
+    "locked phone uk",
+    "how to unlock phone to use another sim",
+    "is my phone locked to a network",
+    "ofcom locked handsets ban",
+    "unlock phone ee o2 vodafone three",
+    "unlock phone before switching network",
+    "sim locked phone",
+    "network unlock code",
+    "switch mobile network locked phone",
+    "sim only deal locked phone"
+  ],
+  "sections": [
+    {
+      "h2": "What is a locked phone?",
+      "html": "<p>A <strong>locked</strong> (or network-locked) phone is set up to accept SIM cards only from the network that sold it. Put in a SIM from another provider and it will usually ask for an unlock code or simply show no service. An unlocked phone works with any compatible network, which is what you need for a SIM-only deal.</p><p>Locking is separate from the <em>contract</em>. You can finish paying for a handset and still have it locked, and you can have a handset that is unlocked while you are still in contract.</p>"
+    },
+    {
+      "h2": "What Ofcom’s ban on locked handsets covers",
+      "html": "<p>Ofcom, the UK communications regulator, banned mobile companies from selling customers locked handsets. The rule came into force on <strong>17 December 2021</strong> and sits in Ofcom’s General Condition C1. Ofcom’s own research found that more than a third of people who decided against switching said a locked phone put them off.</p><p>The important detail is that the ban is about what providers <strong>sell</strong>. Phones bought before it took effect can still be locked, and Ofcom’s guidance says providers should clearly set out when a customer can unlock a device, or when it will be unlocked automatically, and any fees (as of December 2026). Where a customer ends a bundle, the guidance says restrictions must be lifted free of charge on or before the day the contract ends.</p>"
+    },
+    {
+      "h2": "How to check whether your phone is locked",
+      "html": "<ol><li><strong>Ask your provider.</strong> Contact the network you bought the phone from and ask whether it is locked and when it can be unlocked. Have your account details and the phone’s IMEI (dial *#06# to see it).</li><li><strong>Try another SIM.</strong> Borrow a SIM from a friend on a different network, or check the provider’s own guidance first so you do not trigger a lock-out. A locked phone will ask for a code or show no service.</li><li><strong>Check the date you bought it.</strong> A phone you bought new after December 2021 from a UK network should not have been sold locked; if it is, tell the provider and, if needed, follow the complaints steps in our <a href=\"/switching/\">switching guide</a>.</li></ol>"
+    },
+    {
+      "h2": "How to unlock a phone before you switch",
+      "html": "<p>Ask your current provider to unlock it, and do this <strong>before</strong> you cancel, because unlocking is much simpler while you are still a customer. Providers’ help pages explain how, so follow your own provider’s process. Fees and waiting periods differ by provider and by when the phone was bought, so use the provider’s own page rather than third-party unlocking websites, which can charge for something you are entitled to ask for directly.</p><p>If you are still paying off the handset, the provider can require the balance to be cleared first. Once the phone is unlocked, you can move your number using a PAC code: our guide to <a href=\"/blog/switch-mobile-provider-keep-number/\">switching network and keeping your number</a> shows the steps.</p>"
+    },
+    {
+      "h2": "What to do if you are stuck",
+      "html": "<p>If a provider will not unlock a phone you believe you are entitled to unlock, or takes too long, put your complaint in writing, keep copies, and ask for a final response. If the issue is not settled, you can take it to the free dispute resolution scheme your provider belongs to (it must be named in your contract or on its website; check Ofcom’s complaints guidance). See our <a href=\"/sim-only-deals/\">SIM-only guide</a> for what to check once you are free to move, and our explainer on <a href=\"/blog/esim-explained/\">eSIM</a> if your phone supports it.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can UK providers still sell locked phones?",
+      "a": "No. Ofcom’s rule banning mobile companies from selling locked handsets came into force on 17 December 2021. Phones sold before then can still be locked."
+    },
+    {
+      "q": "Is it free to unlock a phone?",
+      "a": "It depends on the provider and your situation. Ofcom’s guidance says providers must clearly state any unlocking fees, and that restrictions must be lifted free of charge when a customer ends a bundle. Check your provider’s own page."
+    },
+    {
+      "q": "Do I need an unlocked phone for a SIM-only deal?",
+      "a": "Yes. A locked phone only works with the network it is locked to, so unlock it before you take a SIM-only plan from someone else."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ofcom: Mobile companies now banned from selling locked handsets",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/mobile-phones/mobile-companies-now-banned-from-selling-locked-handsets"
+    },
+    {
+      "title": "Ofcom: Mobile firms to be banned from selling ‘locked’ handsets",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/mobile-phones/mobile-firms-banned-from-selling-locked-handsets"
+    },
+    {
+      "title": "Ofcom: Guidance under General Condition C1 (contract requirements)",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/consultations/uncategorised/7773-review-general-conditions/ofcom-guidance-general-condition-c1-contract-requirements.pdf"
+    }
+  ],
+  "related": [
+    "sim-only-deals",
+    "switching",
+    "blog/switch-mobile-provider-keep-number"
+  ]
+}
