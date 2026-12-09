@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-09",
+  "type": "post",
+  "slug": "blog/using-your-phone-abroad-roaming-limit-uk",
+  "date": "2026-12-09",
+  "eyebrow": "Mobile abroad",
+  "title": "Using Your UK Phone Abroad: The £45 Roaming Limit",
+  "description": "Travelling this winter? How the UK £45 mobile data roaming limit and usage alerts work, what to check with your network and how to avoid a surprise bill.",
+  "h1": "Using your UK phone abroad: the £45 roaming limit, alerts and a pre-flight checklist",
+  "intro": "Since Brexit, free roaming in Europe is no longer guaranteed by law for UK customers, and many holidaymakers are heading away over Christmas and New Year. Two protections still apply to your mobile data bill: a spending limit and usage alerts. Here is how they work, what they do not cover and what to check before you fly.",
+  "cardText": "How the £45 data roaming limit and usage alerts protect you abroad, plus a quick checklist before you travel.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/A_sea_of_clouds_below_the_plane_wing.jpg/1920px-A_sea_of_clouds_below_the_plane_wing.jpg",
+    "alt": "View from a plane window of an aircraft wing above a sea of clouds",
+    "credit": "Priyaflorenceshah / CC BY-SA 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:A_sea_of_clouds_below_the_plane_wing.jpg"
+  },
+  "keywords": [
+    "uk roaming charges abroad",
+    "£45 roaming limit",
+    "mobile data roaming limit uk",
+    "roaming alerts uk",
+    "does my uk phone work in europe",
+    "roaming charges europe after brexit",
+    "how to avoid roaming charges",
+    "mobile roaming bill shock",
+    "turn off data roaming",
+    "uk sim abroad christmas holiday",
+    "roaming charges eu uk customers",
+    "roaming spending cap ofcom"
+  ],
+  "sections": [
+    {
+      "h2": "Do UK mobile customers still get free roaming in Europe?",
+      "html": "<p>Not by law. UK government guidance says surcharge-free roaming in the EU and EEA is <strong>no longer guaranteed</strong> for UK customers, so whether you pay extra depends on your network and your plan. Many providers still include some roaming in certain countries, often with a fair-use data limit, and some charge a daily fee or add-on. Terms change, so check your own provider’s roaming page (as of December 2026).</p><p>For how the EU’s own rules work for customers of EU networks, see our <a href=\"/blog/eu-roam-like-at-home-explained/\">roam like at home explainer</a> and the wider <a href=\"/roaming/\">roaming guide</a>.</p>"
+    },
+    {
+      "h2": "How the £45 data roaming limit works",
+      "html": "<p>UK government guidance says there is a limit on mobile data spending abroad of <strong>£45 per monthly billing period</strong> (excluding VAT). When you reach it, you can carry on using data abroad only if you actively choose to keep spending. Ofcom’s rules describe it as a default financial limit that you cannot go over without opting in.</p><ul><li>It stops runaway charges from background apps, maps and video.</li><li>It is a limit on <em>data</em> roaming charges; calls, texts and other services are charged under your plan’s own terms.</li><li>If you are on a plan that already includes roaming, you may never get near it.</li></ul><p>The limit is a safety net, not a price. £45 is a lot to spend on data you did not plan to use, so treat it as the last line of defence.</p>"
+    },
+    {
+      "h2": "Usage alerts: what you should be told",
+      "html": "<p>Government guidance says customers should be alerted when they reach <strong>80% and 100%</strong> of their data usage limit. Ofcom’s roaming rules also say providers must send an automatic message when you arrive in another country, explaining roaming charges or limits, unless you have opted out of such alerts.</p><p>Do not assume the text will arrive: you need signal to receive it and you may have changed SIM or switched to an eSIM. If you want to keep your UK number while using a local or travel eSIM, our guide to <a href=\"/blog/esim-explained/\">eSIMs explained</a> covers how that works.</p>"
+    },
+    {
+      "h2": "Ireland, Northern Ireland and border areas",
+      "html": "<p>Phones near borders can latch onto a foreign network without you moving. For Northern Ireland, government guidance says operators must give customers information on avoiding accidental roaming and take reasonable steps to protect them from paying roaming charges for inadvertent roaming. If you live or travel near the border, set your phone to choose your network manually and check what your provider says about Irish networks.</p>"
+    },
+    {
+      "h2": "Pre-flight checklist before you travel",
+      "html": "<ol><li><strong>Read your provider’s roaming page</strong> for your destination: is it included, capped or charged per day?</li><li><strong>Check the fair-use data allowance abroad</strong>, which is often lower than your UK allowance.</li><li><strong>Switch off data roaming</strong> in your phone settings if you plan to rely on wi-fi, then switch it on only when needed.</li><li><strong>Turn off automatic app updates, cloud backups and video autoplay.</strong></li><li><strong>Look at the alternatives:</strong> a travel eSIM or a local SIM can be cheaper on longer trips, but you may lose your normal number for calls unless your phone supports dual SIM.</li><li><strong>Compare plans before you renew.</strong> If you travel often, a plan with roaming included can be better value: see our <a href=\"/mobile/\">mobile provider comparison</a> and <a href=\"/sim-only-deals/\">SIM-only guide</a>.</li></ol><p>Your own network’s terms are what count; we cannot see what your plan includes, and nothing here is a quote or a recommendation of a particular plan.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a limit on how much I can be charged for data roaming?",
+      "a": "Yes. UK government guidance sets a limit of £45 per monthly billing period (excluding VAT). Once you reach it, you can only keep using data abroad if you choose to continue."
+    },
+    {
+      "q": "Will my network warn me before I hit the limit?",
+      "a": "Government guidance says alerts should be sent at 80% and 100% of data usage, and Ofcom’s rules require a message on arrival in another country unless you have opted out. Check your provider’s settings to make sure alerts are switched on."
+    },
+    {
+      "q": "Is roaming free in Europe for UK customers?",
+      "a": "It is not guaranteed by law. Some networks include European roaming in certain plans, others charge a daily fee or per-megabyte rate. Check your provider’s terms for your destination."
+    },
+    {
+      "q": "What is the safest way to avoid a roaming bill?",
+      "a": "Turn data roaming off, use wi-fi, and check your provider’s roaming rules before you leave. For longer trips, compare a travel eSIM or a plan that includes roaming."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Using your mobile in EU and EEA countries",
+      "url": "https://www.gov.uk/guidance/mobile-roaming-after-eu-exit"
+    },
+    {
+      "title": "Ofcom: Using your mobile abroad – new roaming alerts for UK holidaymakers",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/new-roaming-alerts-for-uk-holidaymakers"
+    }
+  ],
+  "related": [
+    "roaming",
+    "mobile"
+  ]
+}
