@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-11",
+  "type": "post",
+  "slug": "blog/gigabit-broadband-checker-project-gigabit",
+  "date": "2026-12-11",
+  "eyebrow": "Broadband guide",
+  "title": "Gigabit Broadband Checker: Is Fibre Coming to You?",
+  "description": "Use the GOV.UK gigabit checker to see if full fibre is available or planned at your UK address, and what to do if it is not in any known plans.",
+  "h1": "Is gigabit broadband coming to your home? How to use the GOV.UK checker",
+  "intro": "If your broadband is slow and your street still waits for fibre, the first question is simple: is an upgrade planned? GOV.UK now has an address checker that shows whether gigabit-capable broadband is available, planned or not in any known plans. This guide explains what it tells you, what Project Gigabit is, and what to do next either way.",
+  "cardText": "The GOV.UK gigabit checker explained: available, planned or no plans, and your options in each case.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1775404393580-eb08ee4ee5bd",
+    "alt": "A lone telephone pole in a green field",
+    "credit": "Benjamin Hibbert-Hingston",
+    "creditUrl": "https://unsplash.com/@hibnoptix"
+  },
+  "keywords": [
+    "gigabit broadband checker",
+    "project gigabit address checker",
+    "is full fibre coming to my area",
+    "check gigabit availability uk",
+    "project gigabit explained",
+    "gigabit capable broadband postcode",
+    "when will i get full fibre",
+    "rural broadband fibre rollout",
+    "fixed wireless broadband 100mbps",
+    "broadband upgrade planned my address"
+  ],
+  "sections": [
+    {
+      "h2": "What the GOV.UK gigabit checker shows",
+      "html": "<p>The official <a href=\"https://www.gov.uk/guidance/check-your-gigabit-broadband-availability\" rel=\"nofollow noopener\">gigabit availability checker</a> on GOV.UK tells you whether gigabit-capable broadband is <strong>already available</strong> at an address, <strong>planned</strong> for it, or <strong>not in any known plans</strong>. Check the page itself for which parts of the UK it covers and how up to date the data is, as the government notes that rollout plans are reviewed regularly and change.</p><p>“Gigabit-capable” generally means full fibre or cable networks that can deliver speeds far beyond older copper lines. If the checker says it is available, see our <a href=\"/full-fibre-broadband/\">full-fibre broadband guide</a> to compare providers.</p>"
+    },
+    {
+      "h2": "What is Project Gigabit?",
+      "html": "<p>Project Gigabit is the government programme to bring gigabit-capable broadband to places the market is unlikely to reach on its own. In its September 2026 progress update, the government says:</p><ul><li>The target is gigabit-capable broadband for <strong>99% of homes and businesses by 2032</strong>.</li><li>Coverage was above 88% according to Ofcom, with roughly <strong>4 million premises</strong> still to reach.</li><li>Project Gigabit had helped bring gigabit-capable broadband to <strong>1.4 million premises</strong> as of March 2026, with more than £2 billion committed through signed contracts.</li></ul><p>The update also says it is not yet possible to say exactly how many of the remaining premises will need public support, and that Building Digital UK reviews providers’ plans every four months, so a premises can move between “planned” and “no plans”. Barriers such as wayleaves (landowner permissions), planning constraints and access to multi-dwelling buildings can slow delivery.</p>"
+    },
+    {
+      "h2": "If the checker says “planned”",
+      "html": "<p>Planned does not mean next month. Look for the builder’s name on the result or your area’s contract information and register interest with that network. Meanwhile, you can ask your current provider whether it is aware of a cheaper way out of a contract once the upgrade arrives: our guide to your <a href=\"/blog/slow-broadband-right-to-leave/\">right to leave without a fee when speeds are poor</a> explains when you can switch early. Avoid signing a long contract on a slow line just before fibre arrives, if you can.</p>"
+    },
+    {
+      "h2": "If your address is not in any known plans",
+      "html": "<p>You are not out of options. The government update says ultrafast broadband, meaning at least <strong>100Mbps</strong>, is already widely available across the UK through <strong>fixed wireless access and satellite broadband</strong>, and that additional satellite options are expected to reach the market in 2026 to 2027. Premises that are exceptionally difficult or costly to connect fall outside Project Gigabit’s scope, so these alternatives matter most for the hardest-to-reach homes.</p><p>Our <a href=\"/rural-broadband/\">rural broadband guide</a> walks through 4G and 5G home broadband, satellite and the universal service obligation. Before paying for any upgrade, measure what you get today: see <a href=\"/broadband-speed/\">how to test your broadband speed</a>.</p>"
+    },
+    {
+      "h2": "New builds, flats and shared buildings",
+      "html": "<p>The government update notes that new-build premises are generally excluded from Project Gigabit because building regulations require gigabit-ready infrastructure. For flats and other multi-dwelling buildings, access is one of the barriers it highlights, so your landlord or managing agent may need to agree to an installation. When you are ready to move, our <a href=\"/switching/\">switching guide</a> explains the process step by step.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What does gigabit-capable broadband mean?",
+      "a": "It means a network able to deliver gigabit speeds, typically full fibre or upgraded cable. The GOV.UK checker tells you whether such a network is available, planned or not in any known plans at your address."
+    },
+    {
+      "q": "How accurate is the gigabit checker?",
+      "a": "Rollout plans change, and Building Digital UK reviews providers’ plans every four months, so treat the result as a guide. Check the GOV.UK page for its current data notes and confirm availability with providers before ordering."
+    },
+    {
+      "q": "What if gigabit broadband is not planned for my home?",
+      "a": "The government says ultrafast broadband of at least 100Mbps is already widely available through fixed wireless access and satellite broadband, so compare those options for your address."
+    },
+    {
+      "q": "When will the UK reach 99% gigabit coverage?",
+      "a": "The government’s target is 99% of homes and businesses by 2032, according to its September 2026 Project Gigabit progress update. It is a target, not a guarantee for any specific address."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Project Gigabit progress update, September 2026",
+      "url": "https://www.gov.uk/government/publications/project-gigabit-progress-update-september-2026/project-gigabit-progress-update-september-2026"
+    },
+    {
+      "title": "GOV.UK: Check your gigabit broadband availability",
+      "url": "https://www.gov.uk/guidance/check-your-gigabit-broadband-availability"
+    }
+  ],
+  "related": [
+    "rural-broadband",
+    "full-fibre-broadband"
+  ]
+}
