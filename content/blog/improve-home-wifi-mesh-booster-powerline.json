@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-14",
+  "type": "post",
+  "slug": "blog/improve-home-wifi-mesh-booster-powerline",
+  "date": "2026-12-14",
+  "eyebrow": "Broadband tips",
+  "title": "Improve Home Wi-Fi: Mesh vs Booster vs Powerline",
+  "description": "Slow Wi-Fi in some rooms? Compare mesh, boosters and powerline adapters, learn Ofcom's advice and check whether your broadband is the real problem first.",
+  "h1": "How to improve your home Wi-Fi: mesh vs booster vs powerline, and when to check your broadband first",
+  "intro": "Buffering upstairs, dropped video calls in the kitchen, a dead spot in the garden room: weak Wi-Fi is one of the most common home broadband complaints. Before you spend money on gadgets, it helps to know whether the problem is your Wi-Fi or your broadband. Here is a plain-English guide to the fixes Ofcom points to, and how they differ.",
+  "cardText": "Mesh, Wi-Fi boosters or powerline adapters? How to fix weak Wi-Fi, and how to tell if your broadband is the real culprit.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1616531770192-6eaea74c2456",
+    "alt": "Laptop showing a video call next to a houseplant",
+    "credit": "Compagnons",
+    "creditUrl": "https://unsplash.com/@sigmund"
+  },
+  "keywords": [
+    "improve home wifi",
+    "wifi dead spots",
+    "mesh wifi vs extender",
+    "wifi booster vs powerline",
+    "powerline adapters explained",
+    "how to boost wifi signal",
+    "slow wifi in some rooms",
+    "ofcom wifi advice",
+    "wifi extender or mesh",
+    "router placement tips"
+  ],
+  "sections": [
+    {
+      "h2": "Is it your Wi-Fi or your broadband?",
+      "html": "<p>Ofcom, the UK communications regulator, makes a point that is easy to forget: <strong>your Wi-Fi connection will never outperform your broadband service</strong>. If the line coming into your home is slow, a better router or extra boxes will not fix it. If speeds are fine near the router but poor in the back bedroom, the problem is Wi-Fi coverage.</p><p>A simple test: run a speed test with a device plugged into the router by Ethernet cable (or standing right next to it), then repeat in the problem room. A big gap means a Wi-Fi coverage issue. A low result in both places points to the broadband line. In that case read our guide to <a href=\"/blog/slow-broadband-right-to-leave/\">slow broadband and your right to leave without a fee</a>, and see how speeds are described on our <a href=\"/broadband-speed/\">broadband speed page</a>.</p>"
+    },
+    {
+      "h2": "Start free: move the router and cut interference",
+      "html": "<p>Before buying anything, try the no-cost fixes. These are general good practice rather than guarantees:</p><ul><li><strong>Place the router centrally</strong> and as high as is practical, in the open rather than inside a cupboard or behind a TV.</li><li><strong>Keep it away from obstructions</strong> such as thick walls, large metal objects and mirrors, which can weaken radio signals.</li><li><strong>Restart the router</strong> and install any software updates your provider offers.</li><li><strong>Use a cable where you can.</strong> A wired Ethernet connection to a TV, games console or desktop computer frees up Wi-Fi capacity for everything else.</li></ul><p>If the router sits in the hallway by the front door because that is where the phone socket is, an extension cable from the master socket is sometimes enough to move it. Ask your provider before changing wiring.</p>"
+    },
+    {
+      "h2": "Wi-Fi mesh systems",
+      "html": "<p>Ofcom says that two or three Wi-Fi mesh boxes placed around your home might help your Wi-Fi reach more rooms. A mesh kit connects to your existing router and creates its own Wi-Fi network, with the boxes (often called nodes or satellites) working together so your devices roam between them.</p><ul><li><strong>Best for:</strong> larger or multi-storey homes, thick walls, or several dead spots.</li><li><strong>Watch out for:</strong> the cost of the kit, and placing nodes too far apart. Each node needs a decent signal from the one before it.</li><li><strong>Bonus:</strong> one network name, so no manual switching between networks.</li></ul>"
+    },
+    {
+      "h2": "Wi-Fi boosters (extenders)",
+      "html": "<p>Ofcom notes that boosters can push your signal into weak spots, but they can also affect your speed. A booster repeats your router's signal, so it works best placed roughly halfway between the router and the weak area, where it still receives a good signal, rather than in the dead spot itself.</p><ul><li><strong>Best for:</strong> one weak area in a smaller home, on a budget.</li><li><strong>Watch out for:</strong> reduced speeds on the extended connection, and a separate network name on some models.</li></ul>"
+    },
+    {
+      "h2": "Powerline adapters",
+      "html": "<p>Ofcom describes powerline as using your home's electrical wiring to carry data around the house. You plug one adapter in near the router and connect it by Ethernet cable, then plug another into a socket in the room you want covered, where it can provide a wired port or its own Wi-Fi.</p><ul><li><strong>Best for:</strong> homes where Wi-Fi struggles to get through solid walls or floors.</li><li><strong>Watch out for:</strong> performance depends on the age and condition of your home's wiring, and adapters generally need to be on the same electrical circuit. Plug them directly into wall sockets rather than extension leads.</li></ul>"
+    },
+    {
+      "h2": "Which should you choose?",
+      "html": "<p>As a rule of thumb: try repositioning the router first, use a cable for fixed devices, then pick mesh for whole-home coverage, a booster for a single weak spot or powerline where walls are the issue. If you are shopping for a new deal anyway, check what router comes with it. Our <a href=\"/broadband/\">broadband comparison page</a> explains the technologies, and if you live outside town centres, see our <a href=\"/rural-broadband/\">rural broadband guide</a> for 4G, 5G and satellite options. Always check the retailer's return policy before you buy, in case a product does not suit your home.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will a Wi-Fi booster make my internet faster?",
+      "a": "Not usually. A booster extends coverage rather than raising your broadband speed, and Ofcom notes boosters can affect speed. Your Wi-Fi will never outperform your broadband service, so check the speed near the router first."
+    },
+    {
+      "q": "Is mesh Wi-Fi better than an extender?",
+      "a": "For larger homes or several weak spots, mesh is usually the more complete fix, since Ofcom says two or three mesh boxes may help Wi-Fi reach more rooms. For one small dead spot, a booster can be enough and costs less."
+    },
+    {
+      "q": "How do powerline adapters work?",
+      "a": "They send data through your home's electrical wiring. You plug one adapter in near the router and another where you need a connection. Results depend on your wiring, so keep them on the same circuit and plugged straight into wall sockets."
+    },
+    {
+      "q": "When should I contact my broadband provider instead?",
+      "a": "If speeds are slow even when you test next to the router with a cable, the issue is likely the line, not your Wi-Fi. Report the fault to your provider and keep a record of your tests. You may have rights if it is not fixed."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ofcom: Improving your wifi experience",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/improving-your-wifi-experience"
+    },
+    {
+      "title": "Ofcom: Get help with broadband and Wi-Fi problems",
+      "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/broadband-wifi-help"
+    }
+  ]
+}

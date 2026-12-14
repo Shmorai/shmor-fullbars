@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-14",
   "slug": "networks",
   "nav": "Which network?",
   "title": "Which Network Does My Mobile Provider Use? (MVNOs)",
@@ -29,6 +29,10 @@
     {
       "h2": "Why it matters",
       "html": "<ul><li><strong>Coverage</strong>: an MVNO’s coverage is its host network’s coverage, so compare postcode maps for the host.</li><li><strong>Price</strong>: MVNOs are often cheaper for the same masts.</li><li><strong>Priority and extras</strong>: some MVNOs get lower priority on busy masts, slower 5G or fewer roaming options.</li><li><strong>Changes</strong>: brands sometimes move networks. We check these regularly, but always confirm with the provider.</li></ul>"
+    },
+    {
+      "h2": "How to check a network's coverage before you switch",
+      "html": "<p>Because an MVNO uses its host network's masts, the coverage that matters is the host's, in the places where you live, work and travel. In the UK, Ofcom's <a href=\"https://checker.ofcom.org.uk/\" rel=\"nofollow noopener\">mobile and broadband checker</a> lets you enter a postcode to see coverage information for the UK networks. In the USA, the FCC's <a href=\"https://broadbandmap.fcc.gov/\" rel=\"nofollow noopener\">National Broadband Map</a> is the official place to look up mobile and fixed broadband availability by address. Network coverage maps are based on predictions and reported data, so signal indoors can differ from the map.</p><p>A practical way to reduce risk: pick a provider that offers a short contract or a SIM-only plan with a one-month term, test it in your own home and commute, then stay or move on. Our <a href=\"/sim-only-deals/\">SIM-only guide</a> and <a href=\"/switching/\">switching guide</a> explain how to keep your number when you change.</p>"
     }
   ],
   "faqs": [
@@ -39,6 +43,14 @@
     {
       "q": "Is giffgaff on O2?",
       "a": "Yes. giffgaff is owned by Virgin Media O2 and runs on the O2 network."
+    },
+    {
+      "q": "How do I find out which network a provider uses?",
+      "a": "Check the provider's own website or help pages, which should name the host network, and compare with the networks table above. Ownership and network deals change, so confirm on the official site before you buy."
+    },
+    {
+      "q": "Do I get the same coverage on an MVNO as on the main network?",
+      "a": "Generally an MVNO's coverage comes from its host network, but plans can differ, for example in 5G access or data speeds. Check the provider's own coverage information and terms for the plan you want."
     }
   ],
   "keywords": [
